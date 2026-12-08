@@ -1,0 +1,4 @@
+pos_group,A_FULL_test_R2,B_NO_CLUB_test_R2,C0_BASE_test_R2,C_RESIDUAL_cv_R2,C0_share_of_full
+FW,0.571,0.442,0.477,0.014,0.84
+MF,0.635,0.394,0.596,-0.030,0.94
+DF,0.693,0.469,0.618,0.039,0.89
